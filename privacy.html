@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — Task Board</title>
+<style>
+  :root { --ink:#1f2328; --soft:#656d76; --line:#d0d7de; --rail:#3d8ea0; --rail-soft:#e6f2f4; }
+  * { box-sizing: border-box; }
+  body {
+    max-width: 720px; margin: 0 auto; padding: 0 24px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink); line-height: 1.65; font-size: 16px;
+  }
+  header.site-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px 0; border-bottom: 1px solid var(--line); margin-bottom: 8px;
+  }
+  .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 15px; letter-spacing: .02em; }
+  .brand-dot { width: 9px; height: 9px; border-radius: 50%; background: #c0392b; display: inline-block; }
+  nav a { color: var(--soft); text-decoration: none; margin-left: 20px; font-size: 14px; font-weight: 600; padding-bottom: 4px; }
+  nav a.active { color: var(--rail); border-bottom: 2px solid var(--rail); }
+  nav a:hover { color: var(--rail); }
+
+  h1 { font-size: 26px; margin: 40px 0 4px; }
+  .updated { color: var(--soft); font-size: 14px; margin-bottom: 36px; }
+  h2 { font-size: 18px; margin-top: 36px; margin-bottom: 10px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  code { background: #f6f8fa; padding: 1px 6px; border-radius: 4px; font-size: 14px; }
+  a { color: var(--rail); }
+
+  footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="brand"><span class="brand-dot"></span>Task Board</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="privacy.html" class="active">Privacy</a>
+    <a href="support.html">Support</a>
+  </nav>
+</header>
+
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: August 6, 2026</p>
+
+<p>Task Board is a Chrome extension for task scheduling and website time tracking. This policy explains exactly what data the extension accesses and how it's used.</p>
+
+<h2>Data collected and how it's used</h2>
+
+<p><strong>Tasks and notes.</strong> Titles, notes, and due dates you enter are stored only in your browser's local storage (<code>chrome.storage.local</code>). They are never transmitted anywhere.</p>
+
+<p><strong>Website time tracking.</strong> To power the Screen Time feature, the extension reads the hostname (e.g. <code>github.com</code>) of your currently active tab — not the full URL, page title, or page content — and records how much time is spent on each domain per day. This data is stored only in <code>chrome.storage.local</code> and is never transmitted off your device.</p>
+
+<p><strong>Location.</strong> To show locally accurate weather, the extension requests your approximate location via the browser's Geolocation API (or, if that's unavailable, an IP-based lookup). Your coordinates are sent to:</p>
+<ul>
+  <li><strong>api.open-meteo.com</strong> — to retrieve current weather conditions</li>
+  <li><strong>api.bigdatacloud.net</strong> — to resolve your coordinates into a city name for display</li>
+  <li><strong>ipwho.is</strong> — used only if browser geolocation is unavailable, to estimate an approximate location from your IP address</li>
+</ul>
+<p>These services receive only the coordinates or IP address needed to return a weather result. No account or identifier is attached to these requests. A result is cached locally for up to 30 minutes to reduce the number of requests made.</p>
+
+<h2>What we don't do</h2>
+<ul>
+  <li>We do not operate a server or database. There is no account, sign-in, or cloud sync.</li>
+  <li>We do not sell, rent, or share your data with third parties for advertising or any other unrelated purpose.</li>
+  <li>We do not track individual pages, URLs, or browsing history beyond the domain-level time totals described above.</li>
+  <li>We do not read page content, keystrokes, clicks, or form data.</li>
+</ul>
+
+<h2>Data storage and deletion</h2>
+<p>All extension data lives in your browser's local storage and is removed automatically if you uninstall the extension. You can clear screen-time data at any time using the Reset button in the Screen Time tab, or export a copy first via the Export menu.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <strong>ankit.singh.engineer1@gmail.com</strong>, or see the <a href="support.html">Support</a> page.</p>
+
+<footer>
+  <p>Task Board — Scheduled Reminders · <a href="index.html">Home</a> · <a href="support.html">Support</a></p>
+</footer>
+
+</body>
+</html>

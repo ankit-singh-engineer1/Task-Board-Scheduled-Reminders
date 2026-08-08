@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Support — Task Board</title>
+<style>
+  :root { --ink:#1f2328; --soft:#656d76; --line:#d0d7de; --rail:#3d8ea0; --rail-soft:#e6f2f4; }
+  * { box-sizing: border-box; }
+  body {
+    max-width: 720px; margin: 0 auto; padding: 0 24px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink); line-height: 1.65; font-size: 16px;
+  }
+  header.site-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px 0; border-bottom: 1px solid var(--line); margin-bottom: 8px;
+  }
+  .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 15px; letter-spacing: .02em; }
+  .brand-dot { width: 9px; height: 9px; border-radius: 50%; background: #c0392b; display: inline-block; }
+  nav a { color: var(--soft); text-decoration: none; margin-left: 20px; font-size: 14px; font-weight: 600; padding-bottom: 4px; }
+  nav a.active { color: var(--rail); border-bottom: 2px solid var(--rail); }
+  nav a:hover { color: var(--rail); }
+
+  h1 { font-size: 26px; margin: 40px 0 10px; }
+  .intro { color: var(--soft); font-size: 16px; margin-bottom: 32px; }
+  h2 { font-size: 18px; margin-top: 40px; margin-bottom: 14px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+  a { color: var(--rail); }
+
+  .contact-box {
+    border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin-bottom: 8px;
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .contact-box strong { font-size: 15px; }
+  .contact-box span { color: var(--soft); font-size: 14.5px; }
+
+  .faq-item { margin-bottom: 22px; }
+  .faq-item h3 { font-size: 15.5px; margin: 0 0 6px; }
+  .faq-item p { margin: 0; color: var(--soft); }
+  .faq-item code { background: #f6f8fa; padding: 1px 6px; border-radius: 4px; font-size: 13.5px; color: var(--ink); }
+
+  footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="brand"><span class="brand-dot"></span>Task Board</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html" class="active">Support</a>
+  </nav>
+</header>
+
+<h1>Support</h1>
+<p class="intro">Need help with Task Board, found a bug, or have a feature idea? Here's how to reach out, plus answers to the questions that come up most.</p>
+
+<h2>Get in touch</h2>
+<div class="contact-box">
+  <strong>Email</strong>
+  <span>ankit.singh.engineer1@gmail.com</span>
+</div>
+<div class="contact-box" style="margin-top:10px;">
+  <strong>Bug reports &amp; feature requests</strong>
+  <span>Open an issue on this project's GitHub repository and describe what happened, including your Chrome version if it's a bug.</span>
+</div>
+
+<h2>Frequently asked questions</h2>
+
+<div class="faq-item">
+  <h3>Why does Task Board ask for location access?</h3>
+  <p>Only to show accurate local weather in the header. It's not used for anything else, and it's never sent anywhere except a weather lookup. See the <a href="privacy.html">Privacy Policy</a> for the exact services involved.</p>
+</div>
+
+<div class="faq-item">
+  <h3>Why does it need access to my tabs?</h3>
+  <p>To power the Screen Time feature, which tracks how long you spend on each website. It only reads the domain (e.g. <code>github.com</code>), never the full URL, page title, or page content.</p>
+</div>
+
+<div class="faq-item">
+  <h3>Is any of my data sent to a server?</h3>
+  <p>No. Tasks and screen-time history stay entirely in your browser's local storage. The only network requests are weather lookups, which send your coordinates and nothing else.</p>
+</div>
+
+<div class="faq-item">
+  <h3>A reminder notification didn't show up</h3>
+  <p>Check that Chrome is allowed to show notifications at the OS level (Windows: Settings → System → Notifications; macOS: System Settings → Notifications → Google Chrome), and that notifications aren't muted for Chrome specifically.</p>
+</div>
+
+<div class="faq-item">
+  <h3>The weather widget shows the wrong city</h3>
+  <p>Task Board uses your device's precise location when available. If location access is off at the OS level, it falls back to a less precise IP-based estimate, which can occasionally resolve to the wrong city. Enabling Location Services for Chrome will fix this.</p>
+</div>
+
+<div class="faq-item">
+  <h3>How do I reset my screen-time data?</h3>
+  <p>Open the Screen Time tab, select the period you want to clear (Today, This Month, or This Year), and use the Reset link next to the total. This can't be undone, so export a backup first from the export menu if you want to keep a copy.</p>
+</div>
+
+<div class="faq-item">
+  <h3>How do I change the theme or accent color?</h3>
+  <p>Tap the gear icon in the header to open Appearance, where you can pick a preset theme, accent color, border radius, and font family.</p>
+</div>
+
+<footer>
+  <p>Task Board — Scheduled Reminders · <a href="index.html">Home</a> · <a href="privacy.html">Privacy</a></p>
+</footer>
+
+</body>
+</html>
